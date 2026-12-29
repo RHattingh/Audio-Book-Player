@@ -1,0 +1,16 @@
+.gradle/
+.idea/
+.kotlin/
+build/
+local.properties
+*.iml
+captures/
+
+# Audiobooks used for testing
+*.m4b
+*.m4a
+*.mp3
+
+# Signing keys
+*.jks
+*.keystore

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Open book with a headphone band, drawn inside the 72dp safe zone of a 108dp adaptive icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- headphone band -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFF4D35E"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:pathData="M32,58 L32,52 A22,22 0 0,1 76,52 L76,58" />
+    <!-- ear cups -->
+    <path android:fillColor="#FFF4D35E" android:pathData="M26,56 h10 a2,2 0 0,1 2,2 v14 a2,2 0 0,1 -2,2 h-10 a2,2 0 0,1 -2,-2 v-14 a2,2 0 0,1 2,-2z" />
+    <path android:fillColor="#FFF4D35E" android:pathData="M72,56 h10 a2,2 0 0,1 2,2 v14 a2,2 0 0,1 -2,2 h-10 a2,2 0 0,1 -2,-2 v-14 a2,2 0 0,1 2,-2z" />
+    <!-- open book -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M41,60 C46,58 50,59 53,61 L53,80 C50,78 46,77 41,79 Z" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M67,60 C62,58 58,59 55,61 L55,80 C58,78 62,77 67,79 Z" />
+</vector>
